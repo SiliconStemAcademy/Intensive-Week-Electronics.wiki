@@ -96,6 +96,10 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
 ######Arduino IDE (C++) -> Compiler (assembly) -> ftdi chip (usb to serial) -> serial bootloader (software that programs chip w/o programmer) -> AVR microcontroller memory
 
 ##9.Your first code
+1.Create an account on codebender.cc  
+2.The codebender interface: making a new sketch, boards, naming, saving, libraries, add files
+3.Syntax: indentation, brackets, and commenting
+
 ####Blank sketch
     setup()
     {
@@ -111,8 +115,8 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
 ####Your First Code
     setup()
     {
-        pinMode(13,OUTPUT);
-        digitalWrite(13,HIGH);
+        pinMode(13,OUTPUT);   //Set pin 13 to an output, see diagram of uC internal, INPUT VS OUTPUT  
+        digitalWrite(13,HIGH); //Set pin 13 to send 5v, DIGITAL VS ANALOG, HIGH VS LOW
     } 
     loop()
     {
