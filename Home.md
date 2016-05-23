@@ -21,13 +21,29 @@ Introduction to code: What is code?, different kinds of code, low level vs high 
 -add potentiometer, read values to serial console. analogRead(). voltage divider, Serial.begin(), serial.write()
 -make if/else to select animations with potentiometer
 -remove all light except ~ pin, fade led w/ analogWrite(), misleading, PWM vs true analog, ADC, rc filter, PWM other uses
--observe servo w/ pwm
+-observe servo w/ pwm, silly rube goldberg machine with diy switch and random() function
 -add another pwm led. Use potentiometer to crossfade between the two. map(), constrain(), 
 -RGB LED, HSV to RGB function
 -Use temperature and or light sensor data to interact with RGB and regular LEDS, SUPERCIRCUIT
+
+-SOLDERING: solder two wires together, solder some resistors on scrap pcb. 
+-solder neopixel feather matrix kit 
+
 -#include libraries<-this is what makes arduino powerful
--Neopixel play, adafruit neopixel library, fast led library, neopixel grid library?  
-  
+-declaring an object, what is an object, object oriented programming
+-Neopixel play, adafruit neopixel library, fast led library, neomatrix library? 
+-set neopixel brightness
+-Char display on neopixel 
+-make neopixel animations and control schemes, interact with physical buttons and sensors
+
+Assemble NODE MCU / ESP8266, Dev boards vs actual parts, prototyping vs finished product
+3.3v vs 5v. 3.3v port on arduino NO NO, reading the data sheet. Max current on pins.
+cmdArduino library
+Building a GUI in ESPBASIC
+Communicating between ESP and Arduino w/ serial
+
+Step away from arduino and control Neopixel directly with ESP Basic  
+   
 ###Mini NeoPixel Array
 
 
