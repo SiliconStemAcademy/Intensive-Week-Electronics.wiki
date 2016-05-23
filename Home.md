@@ -11,6 +11,8 @@ Introduction to code: What is code?, different kinds of code. What is a microcon
 -Intro to Arduino syntax, setup() and loop(), indentation, brackets, commenting 
 -first sketch: Power button circuit with pin 13. pinMode(), digitalWrite(), digital vs analog, HIGH vs LOW  
 -make led blink: digitalWrite(), delay(), declare a variable-> delayTime and LED_pin, camel case vs underscore
+-add more leds: make your first user function for different animations, setup pinMode with a for loop
+-make animations the simple way with switch/case statement and variable array. Different ways to initialize array.  
 
   
 ###Mini NeoPixel Array
