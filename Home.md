@@ -40,11 +40,12 @@ Assemble NODE MCU / ESP8266, Dev boards vs actual parts, prototyping vs finished
 3.3v vs 5v. 3.3v port on arduino NO NO, reading the data sheet. Max current on pins.
 cmdArduino library
 Building a GUI in ESPBASIC
-Communicating between ESP and Arduino w/ serial
-
-Step away from arduino and control Neopixel directly with ESP Basic  
+Communicating between ESP and Arduino w/ serial, SoftwareSerial library
    
 ###Mini NeoPixel Array
-
+Step away from arduino and control Neopixel directly with ESP Basic
 
 ###NeoPixel String
+-solder power board
+-Mount LED's, power board, and Arduinos on Pegboard
+-Communicating with two arduinos from one esp8266, serial1 and 2 in ESPBasic
