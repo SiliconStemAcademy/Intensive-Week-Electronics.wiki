@@ -76,7 +76,8 @@ Materials: Breadboard, Arduino, 330 ohm resistor, Jumper wires
   
 ##7.Building a DIY switch
 Materials: 2x Jumper wires, Copper tape, Paper
-Wire between resistor and LED positive.
+Wire between resistor and LED positive.  
+  
     5v----[330ohm]---[switch]-|     (positive)
                                |D) <-LED
     GND-----------------------|     (negative)
