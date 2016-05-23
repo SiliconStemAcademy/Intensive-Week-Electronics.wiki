@@ -21,8 +21,12 @@ Introduction to code: What is code?, different kinds of code, low level vs high 
 -add potentiometer, read values to serial console. analogRead(). voltage divider, Serial.begin(), serial.write()
 -make if/else to select animations with potentiometer
 -remove all light except ~ pin, fade led w/ analogWrite(), misleading, PWM vs true analog, ADC, rc filter, PWM other uses
+-observe servo w/ pwm
 -add another pwm led. Use potentiometer to crossfade between the two. map(), constrain(), 
-#include libraries<-this is what makes arduino powerful
+-RGB LED, HSV to RGB function
+-Use temperature and or light sensor data to interact with RGB and regular LEDS, SUPERCIRCUIT
+-#include libraries<-this is what makes arduino powerful
+-Neopixel play, adafruit neopixel library, fast led library, neopixel grid library?  
   
 ###Mini NeoPixel Array
 
