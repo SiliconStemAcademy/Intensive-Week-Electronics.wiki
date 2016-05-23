@@ -75,7 +75,7 @@ Materials: Breadboard, Arduino, 330 ohm resistor, Jumper wires
 *Observe what happens when you swap the 330 ohm for a 10k ohm.
   
 ##7.Building a DIY switch
-Materials: 2x Jumper wires, Copper tape, Paper
+Materials: 2x Jumper wires, Copper tape, Paper  
 Wire between resistor and LED positive.  
   
     5v----[330ohm]---[switch]-|     (positive)
