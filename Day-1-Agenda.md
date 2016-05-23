@@ -16,6 +16,17 @@ Overview of Day
   11. Multiple LED's 
 
 ###Your First Code
+####Blank sketch
+    setup()
+    {
+    
+    }
+    loop()
+    {
+    
+    }
+  
+  
     setup()
     {
         pinMode(13,OUTPUT);
