@@ -126,16 +126,54 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
   
 ##10.Blink an LED
 make led blink: digitalWrite(), delay(), declare a variable,scope-> delayTime and LED_pin, camel case vs underscore
+
+######Start
 16Mhz = 16 million cycles per second, 1 cycle for digitalWrite, 3 cycles for reads
+    setup()
+    {
+        pinMode(13,OUTPUT);
+    }
+    loop()
+    {
+        digitalWrite(13,HIGH);
+        digitalWrite(13,LOW);
+    }
+######Add delay()
+    setup()
+    {
+        pinMode(13,OUTPUT);
+    }
+    loop()
+    {
+        digitalWrite(13,HIGH);
+        delay(500);
+        digitalWrite(13,LOW);
+        delay(500);
+    }
+######Add variables
+    int LED_pin = 13;
+    delayTime = 500;
+    setup()
+    {
+        pinMode(LED_pin,OUTPUT);
+    }
+    loop()
+    {
+        digitalWrite(LED_pin,HIGH);
+        delay(delayTime);
+        digitalWrite(LED_pin,LOW);
+        delay(delayTime);
+    }
 
 ##11.Multiple LEDs's
 add more leds: make your first user function for different animations, ,scope
 ####Setup pinMode() with a for loop
     setup()
     {
-        for(int i=0; i<8; i++)
+        for(int i=0; i<8; i++)  //for(setup;test;increment)
         {
-            pinMode(5+i,OUTPUT);
+            pinMode(5+i,OUTPUT); //using the i variable to count through the pins
+                                 //Scope: i is only accessible from within this for loop
         }
     }
   
