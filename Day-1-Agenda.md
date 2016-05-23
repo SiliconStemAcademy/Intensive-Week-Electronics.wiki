@@ -63,7 +63,7 @@ The current is the measure of the amount of flow of electricity. In the water an
 Materials: Breadboard, Arduino, 330 ohm resistor, Jumper wires
 
     5v----[330ohm]----|  (positive)
-                      |D) LED
+                      |D) <-LED
     GND---------------|  (negative)
 #
     _|0|_  LED
@@ -71,8 +71,25 @@ Materials: Breadboard, Arduino, 330 ohm resistor, Jumper wires
     |   |
         |
     
-    -   +
+    -   +  
+*Observe what happens when you swap the 330 ohm for a 10k ohm.
   
+##7.Building a DIY switch
+Materials: 2x Jumper wires, Copper tape, Paper
+Wire between resistor and LED positive.
+    5v----[330ohm]---[switch]-|     (positive)
+                               |D) <-LED
+    GND-----------------------|     (negative)
+  
+  
+##8.What is code? What is a microcontroller? What is Arduino?
+####What is code?
+####What is a microcontroller?
+Small dumb computer.  
+CPU, INPUTS, OUTPUTS, and MEMORY  
+  
+####What is Arduino?
+Arduino IDE (C++) -> Compiler (assembly) -> ftdi chip (usb to serial) -> serial bootloader (software that programs chip w/o programmer) -> AVR microcontroller memory
 
 ##9.Your first code
 ####Blank sketch
