@@ -4,5 +4,13 @@ Tour of Facility
 Introduction of Students - Name, age, favorite website  
 Overview of Day
   1. What the class does and does not cover
-  2. Why should we care about learning this
-  3. 
+  2. Why should we care about learning this?
+  3. Philosophy behind course. 
+  4. Identification of parts in SIK
+  5. Basics of Electricity
+  6. Lighting an LED
+  7. Building a DIY switch
+  8. What is code? What is a microcontroller? What is Arduino?
+  9. Your first code
+  10. Blink LED
+  11. Multiple LED's  
