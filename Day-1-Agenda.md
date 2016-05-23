@@ -15,18 +15,20 @@ Overview of Day
   10. Blink LED
   11. Multiple LED's 
 
-###Your First Code
+
 ####Blank sketch
     setup()
     {
-    
+        //Setup name is misleading. Code in this area runs once when microcontroller boots up.
     }
+  
     loop()
     {
-    
-    }
+        //Commands in loop repeat infinitely after setup runs once
+    }  
   
   
+####Your First Code
     setup()
     {
         pinMode(13,OUTPUT);
