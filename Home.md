@@ -6,10 +6,12 @@
 -Build DIY Button and add it to circuit
 --Lessons: How a button works. Broken circuit.
   
-Introduction to code: What is code? What is a microcontroller? What is Arduino?, translation story
--Codebender Accounts, Intro to codebender interface
+Introduction to code: What is code?, different kinds of code. What is a microcontroller?, uC functional model. What is Arduino?, translation story. 
+-Codebender Accounts, Intro to codebender interface, Arduino cheat sheet
 -Intro to Arduino syntax, setup() and loop(), indentation, brackets, commenting 
--first sketch: Power button circuit with pin 13  
+-first sketch: Power button circuit with pin 13. pinMode(), digitalWrite(), digital vs analog, HIGH vs LOW  
+-make led blink: digitalWrite(), delay(), declare a variable-> delayTime and LED_pin
+
   
 ###Mini NeoPixel Array
 
