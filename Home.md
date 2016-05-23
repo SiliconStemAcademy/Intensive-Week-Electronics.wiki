@@ -10,7 +10,7 @@ Introduction to code: What is code?, different kinds of code. What is a microcon
 -Codebender Accounts, Intro to codebender interface, Arduino cheat sheet
 -Intro to Arduino syntax, setup() and loop(), indentation, brackets, commenting 
 -first sketch: Power button circuit with pin 13. pinMode(), digitalWrite(), digital vs analog, HIGH vs LOW  
--make led blink: digitalWrite(), delay(), declare a variable-> delayTime and LED_pin
+-make led blink: digitalWrite(), delay(), declare a variable-> delayTime and LED_pin, camel case vs underscore
 
   
 ###Mini NeoPixel Array
