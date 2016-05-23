@@ -14,8 +14,11 @@ Overview of Day
   9. Your first code
   10. Blink LED
   11. Multiple LED's 
+  
+#1.What this class does and does not cover
 
 
+#9.Your first code
 ####Blank sketch
     setup()
     {
