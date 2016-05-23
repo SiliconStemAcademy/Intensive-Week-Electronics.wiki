@@ -13,4 +13,16 @@ Overview of Day
   8. What is code? What is a microcontroller? What is Arduino?
   9. Your first code
   10. Blink LED
-  11. Multiple LED's  
+  11. Multiple LED's 
+
+###Your First Code
+    setup()
+    {
+        pinMode(13,OUTPUT);
+        digitalWrite(13,HIGH);
+    } 
+    loop()
+    {
+    }  
+
+ 
