@@ -12,7 +12,9 @@ Introduction to code: What is code?, different kinds of code, low level vs high 
 -first sketch: Power button circuit with pin 13. pinMode(), digitalWrite(), digital vs analog, HIGH vs LOW    
 -make led blink: digitalWrite(), delay(), declare a variable,scope-> delayTime and LED_pin, camel case vs underscore  
 -add more leds: make your first user function for different animations, setup pinMode with a for loop,scope  
--make animations the simple way with if/else if/else statement and variable array. Different ways to initialize array.   
+-make animations the simple way with if/else if/else statement and variable array. Different ways to initialize array. 
+  
+DAY 2    
 -make animation bit into a user function with input  
 -add a software on/off button to the circuit. digitalRead(), two ways to setup pinMode INPUT vs INPUT_PULLUP    
 -add another button in the opposite way. Write user function with return for button1Pressed() and button2Pressed()  
