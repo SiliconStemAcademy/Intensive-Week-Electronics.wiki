@@ -19,7 +19,7 @@ Overview of Day
 ***
 
 
-#1.What this class does and does not cover
+##1.What this class does and does not cover
 This class is an introduction to the foundations of programming through the use of Arduino and an introduction to various types of electronic prototyping and development specific hardware.  
 This class does not cover computer science or electrical engineering. We are simply learning to use simple tools that allow for the rapid testing of ideas.  
 IE Using Legos to build a model rather than carving from wood.  
@@ -27,7 +27,7 @@ IE Using Legos to build a model rather than carving from wood.
 
 ***
 
-#2.Why should we care about learning this?
+##2.Why should we care about learning this?
   1.Building things is fun.
   2.Creation vs Consumption
   3.Having examples of things you make/code/do on your resume = GOLD
@@ -36,7 +36,7 @@ IE Using Legos to build a model rather than carving from wood.
 
 ***
 
-#9.Your first code
+##9.Your first code
 ####Blank sketch
     setup()
     {
