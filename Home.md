@@ -46,6 +46,6 @@ Communicating between ESP and Arduino w/ serial, SoftwareSerial library
 Step away from arduino and control Neopixel directly with ESP Basic
 
 ###NeoPixel String
--solder power board
--Mount LED's, power board, and Arduinos on Pegboard
--Communicating with two arduinos from one esp8266, serial1 and 2 in ESPBasic
+-solder power board  
+-Mount LED's, power board, and Arduinos on Pegboard   
+-Communicating with two arduinos from one esp8266, serial1 and 2 in ESPBasic  
