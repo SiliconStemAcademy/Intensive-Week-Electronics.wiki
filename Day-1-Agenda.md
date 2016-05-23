@@ -101,24 +101,24 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
 3.Syntax: indentation, brackets, and commenting
 
 ####Blank sketch
-    setup()
+    void setup()  //void is return type, setup() is the name of the function
     {
         //Setup name is misleading. Code in this area runs once when microcontroller boots up.
     }
   
-    loop()
+    void loop()
     {
         //Commands in loop repeat infinitely after setup runs once
     }  
   
   
 ####Your First Code
-    setup()
+    void setup()
     {
         pinMode(13,OUTPUT);   //Set pin 13 to an output, see diagram of uC internal, INPUT VS OUTPUT  
         digitalWrite(13,HIGH); //Set pin 13 to send 5v, DIGITAL VS ANALOG, HIGH VS LOW
     } 
-    loop()
+    void loop()
     {
         //empty
     }  
@@ -128,21 +128,21 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
 make led blink: digitalWrite(), delay(), declare a variable,scope-> delayTime and LED_pin, camel case vs underscore
 
 ######16Mhz = 16 million cycles per second, 1 cycle for digitalWrite, 3 cycles for reads  
-    setup()
+    void setup()
     {
         pinMode(13,OUTPUT);
     }
-    loop()
+    void loop()
     {
         digitalWrite(13,HIGH);
         digitalWrite(13,LOW);
     }
 ######Add delay()
-    setup()
+    void setup()
     {
         pinMode(13,OUTPUT);
     }
-    loop()
+    void loop()
     {
         digitalWrite(13,HIGH);
         delay(500);
@@ -152,11 +152,11 @@ make led blink: digitalWrite(), delay(), declare a variable,scope-> delayTime an
 ######Add variables
     int LED_pin = 13;
     delayTime = 500;
-    setup()
+    void setup()
     {
         pinMode(LED_pin,OUTPUT);
     }
-    loop()
+    void loop()
     {
         digitalWrite(LED_pin,HIGH);
         delay(delayTime);
