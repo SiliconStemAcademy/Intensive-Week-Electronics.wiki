@@ -27,11 +27,15 @@ IE Using Legos to build a model rather than carving from wood.
   
 
 ##2.Why should we care about learning this?
-  1.Building things is fun.
-  2.Creation vs Consumption
-  3.Having examples of things you make/code/do on your resume = GOLD
-  4.It's artistic and creative. You can realize strange new ideas: Dead cat album
-  5.Freelance opportunities
+  1.Building things is fun.  
+  2.Creation vs Consumption  
+  3.Having examples of things you make/code/do on your resume = GOLD  
+  4.It's artistic and creative. You can realize strange new ideas: Dead cat album  
+  5.Freelance opportunities  
+  
+##3.Philosophy Behind Course
+#####EXPLORATION -> LEARNING -> SYNTHESIS
+  
 
   
 
