@@ -83,13 +83,17 @@ Wire between resistor and LED positive.
   
   
 ##8.What is code? What is a microcontroller? What is Arduino?
-####What is code?
+####What is a programing language or code?
+Code is exactly what is sounds like. Its a language of regular everyday words that has a hidden meaning. In our case the language is the programming language and the hidden meaning is the 1's and 0's that the computer speaks in. What are those 1's and 0's anyway? How a computer works. Memory is a series of addresses with numbers stored at those addresses. The computer looks at certain addresses for commands. It then does computations on addresses. Old computers directly read the bytes at each address with lights or punch cards. Computers became COOL when someone decided to map those byte numbers to alpha numeric characters and the first computers with monitors and keyboards we're born. Not quite a GUI, but far from the 1's and 0's directly represented on punch cards.
+
 ####What is a microcontroller?
 Small dumb computer.  
 CPU, INPUTS, OUTPUTS, and MEMORY  
   
 ####What is Arduino?
-Arduino IDE (C++) -> Compiler (assembly) -> ftdi chip (usb to serial) -> serial bootloader (software that programs chip w/o programmer) -> AVR microcontroller memory
+Arduino is a microcontroller ecosystem spanning many hardware platforms. It consists of a C++ variant language referred to as Arduino, a serial bootloader, a hardware development and prototyping board, and an IDE also called Arduino. Arduino is popular and powerful because it is simple to set up and begin developing.
+
+######Arduino IDE (C++) -> Compiler (assembly) -> ftdi chip (usb to serial) -> serial bootloader (software that programs chip w/o programmer) -> AVR microcontroller memory
 
 ##9.Your first code
 ####Blank sketch
