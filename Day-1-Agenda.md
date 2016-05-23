@@ -48,7 +48,7 @@ This course is mainly focused on exploration. Do not feel pressured to "learn" a
     3.USB Cable           10.Buttons  
     4.Servo               11.Photoresistor  
     5.Breadboard          12. RGB LED  
-    6.Resistors 10k ohm    13. Temperature sensor  
+    6.Resistors 10k ohm   13. Temperature sensor  
     7.Resistors 330 ohm  
   
 ##5.Basics of Electricity
