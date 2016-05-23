@@ -128,7 +128,7 @@ Arduino is a microcontroller ecosystem spanning many hardware platforms. It cons
 make led blink: digitalWrite(), delay(), declare a variable,scope-> delayTime and LED_pin, camel case vs underscore
 
 ######Start
-16Mhz = 16 million cycles per second, 1 cycle for digitalWrite, 3 cycles for reads
+16Mhz = 16 million cycles per second, 1 cycle for digitalWrite, 3 cycles for reads  
     setup()
     {
         pinMode(13,OUTPUT);
