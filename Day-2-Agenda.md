@@ -140,3 +140,49 @@ Review: for() loop, user function (talk about void briefly), user function with 
 ##RGB LED
 -RGB LED, HSV to RGB function
 -Use temperature and or light sensor data to interact with RGB and regular LEDS, map() constrain()
+-https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-3-driving-an-rgb-led  
+  
+    void showRGB(int color)
+    {
+        int redIntensity;
+        int greenIntensity;
+        int blueIntensity;
+
+        // Here we'll use an "if / else" statement to determine which
+        // of the three (R,G,B) zones x falls into. Each of these zones
+        // spans 255 because analogWrite() wants a number from 0 to 255.
+
+        // In each of these zones, we'll calculate the brightness
+        // for each of the red, green, and blue LEDs within the RGB LED.
+
+        if (color <= 255)          // zone 1
+        {
+            redIntensity = 255 - color;    // red goes from on to off
+            greenIntensity = color;        // green goes from off to on
+            blueIntensity = 0;             // blue is always off
+        }
+        else if (color <= 511)     // zone 2
+        {
+            redIntensity = 0;                     // red is always off
+            greenIntensity = 255 - (color - 256); // green on to off
+            blueIntensity = (color - 256);        // blue off to on
+        }
+        else // color >= 512       // zone 3
+        {
+            redIntensity = (color - 512);         // red off to on
+            greenIntensity = 0;                   // green is always off
+            blueIntensity = 255 - (color - 512);  // blue on to off
+        }
+
+        // Now that the brightness values have been set, command the LED
+        // to those values
+
+       analogWrite(RED_PIN, redIntensity);
+       analogWrite(BLUE_PIN, blueIntensity);
+       analogWrite(GREEN_PIN, greenIntensity);
+}
+
+##Libraries
+-Neopixel, cmdArduino, Neomatrix  
+  
+
