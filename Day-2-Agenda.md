@@ -86,8 +86,10 @@ Review: for() loop, user function (talk about void briefly), user function with 
         }
     }
         
--IF/else logic between the two buttons. AND OR XOR NOR
--while() loop, loop after button pressed, different infinite loops while(1) for(;;)
+-IF/else logic between the two buttons. AND OR XOR NOR  
+  
+-while() loop, loop after button pressed, different infinite loops while(1) for(;;)  
+  
     void loop()
     {
         while(!button1Pressed());
@@ -97,7 +99,8 @@ Review: for() loop, user function (talk about void briefly), user function with 
         }
     }
 
--while loop, loop while button pressed
+-while loop, loop while button pressed  
+  
     void loop()
     {
         while(button1Pressed())
@@ -105,9 +108,32 @@ Review: for() loop, user function (talk about void briefly), user function with 
             //your code
         }
     }
+
 ##Add a potentiometer (analogRead, serial.write)
--add potentiometer, read values to serial console. analogRead(). voltage divider, Serial.begin(), serial.write()
--make if/else to select animations with potentiometer
+-add potentiometer, read values to serial console. analogRead(). voltage divider, Serial.begin(), serial.println()  
+
+    int pinReading = 0; 
+    void setup()
+    {
+        Serial.begin(9600);
+        pinMode(A0,INPUT);
+    }
+    void loop()
+    {
+        pinReading = analogRead(A0);
+        Serial.println(pinReading);
+        delay(50);
+    }
+        
+-make if/else to select animations with potentiometer  
+  
+    void loop()
+    {
+        if(pinReading >= 0 && pinReading < 5) animation1; 
+        else if() animation2;
+        else off();
+    }
+    
 ##Fading LED (analogWrite)
 -remove all light except ~ pin, fade led w/ analogWrite(), misleading, PWM vs true analog, ADC, rc filter, PWM other uses
 -observe servo w/ pwm, -add another pwm led. Use potentiometer to crossfade between the two. map(), constrain(),
