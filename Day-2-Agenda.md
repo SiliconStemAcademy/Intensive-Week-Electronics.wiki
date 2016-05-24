@@ -25,6 +25,7 @@ Review: for() loop, user function (talk about void briefly), user function with 
             
 ##How to random  
 -Use random  
+  
      long randNumber;  
      void randomPin() 
      {
@@ -45,10 +46,65 @@ Review: for() loop, user function (talk about void briefly), user function with 
      }
   
 ##Add a button (digitalRead, INPUT vs INPUT_PULLUP)
--add a software on/off button to the circuit. digitalRead(), two ways to setup pinMode INPUT vs INPUT_PULLUP
--add another button in the opposite way. Write user function with return for button1Pressed() and button2Pressed()
+-add a software on/off button to the circuit. digitalRead(), two ways to setup pinMode INPUT vs INPUT_PULLUP, two ways to set up button for INPUT
+
+    void setup()
+    {
+        pinMode(3,INPUT);
+        pinMode(4,INPUT_PULLUP)
+    }
+    void loop()
+    {
+        if(button1Pressed())
+        {
+            //blink or animate
+        }
+    }
+-add another button in the opposite way. Write user function with return for button1Pressed() and button2Pressed(), return type
+   
+    bool button1Pressed()
+    {
+        if(digitalRead(3) == true)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+    
+    bool button2Pressed()
+    {
+        if(digitalRead(4) == false)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+        
 -IF/else logic between the two buttons. AND OR XOR NOR
 -while() loop, loop after button pressed, different infinite loops while(1) for(;;)
+    void loop()
+    {
+        while(!button1Pressed());
+        while(true)
+        {
+            //your code
+        }
+    }
+
+-while loop, loop while button pressed
+    void loop()
+    {
+        while(button1Pressed())
+        {
+            //your code
+        }
+    }
 ##Add a potentiometer (analogRead, serial.write)
 -add potentiometer, read values to serial console. analogRead(). voltage divider, Serial.begin(), serial.write()
 -make if/else to select animations with potentiometer
