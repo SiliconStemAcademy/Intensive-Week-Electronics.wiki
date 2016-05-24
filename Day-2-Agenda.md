@@ -23,9 +23,9 @@ Review: for() loop, user function (talk about void briefly), user function with 
     }
             
             
-##How to random
--Use random
-     long randNumber;
+##How to random  
+-Use random  
+     long randNumber;  
      void randomPin() 
      {
         // if analog input pin 0 is unconnected, random analog
