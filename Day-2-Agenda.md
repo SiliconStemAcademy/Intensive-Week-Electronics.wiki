@@ -3,6 +3,7 @@
 DAY 2
 Review: for() loop, user function (talk about void briefly), user function with input
 
+Goals for programming: Write functions for making animations in an intuitive fashion. Use of variables to store and retrieve information. Ability to use libraries.
 
 -make animations the simple way with if/else if/else statement and variable array. Different ways to initialize array.
 
