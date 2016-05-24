@@ -5,8 +5,45 @@ Review: for() loop, user function (talk about void briefly), user function with 
 
 ##Animations the simple way
 -make animations the simple way with if/else if/else statement and variable array. Different ways to initialize array.
+
+    void blinkPin(int pin)
+    {
+        pin = constrain(pin,6,13);
+        digitalWrite(pin,HIGH);
+        delay(delayTime);
+        digitalWrite(pin,LOW);
+        delay(delayTime);
+    }
+    void easyAnimate(int lightArray[])
+    {
+        for(int i=0; lightArray[i] != NULL; i++)
+        {
+            blinkPin(lightArray[i]);
+        }
+    }
+            
+            
 ##How to random
 -Use random
+    long randNumber;
+    void randomPin() 
+    {
+       // if analog input pin 0 is unconnected, random analog
+       // noise will cause the call to randomSeed() to generate
+       // different seed numbers each time the sketch runs.
+       // randomSeed() will then shuffle the random function.
+       randomSeed(analogRead(0));
+
+      // print a random number from 0 to 299
+      randNumber = random(300);
+      blinkPin(randNumber);
+
+      // print a random number from 10 to 19
+      randNumber = random(10, 20);
+      blinkPin(randNumber);
+      delay(50);
+    }
+  
 ##Add a button (digitalRead, INPUT vs INPUT_PULLUP)
 -add a software on/off button to the circuit. digitalRead(), two ways to setup pinMode INPUT vs INPUT_PULLUP
 -add another button in the opposite way. Write user function with return for button1Pressed() and button2Pressed()
