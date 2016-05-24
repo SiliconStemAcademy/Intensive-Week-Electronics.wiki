@@ -52,6 +52,9 @@ Step away from arduino and control Neopixel directly with ESP Basic
 ###NeoPixel String  
 -solder power board    
 -Mount LED's, power board, and Arduinos on Pegboard     
--Communicating with two arduinos from one esp8266, serial1 and 2 in ESPBasic    
+-Communicating with two arduinos from one esp8266, serial1 and 2 in ESPBasic
 
-Random function
+Team 1: build wifi and power distro board
+Team 2: program animations and settings for strip
+Team 3: Mount Led strips on pegboard
+Team 4: Program User interface    
