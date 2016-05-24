@@ -185,7 +185,12 @@ Review: for() loop, user function (talk about void briefly), user function with 
 ##Libraries
 -RGBlink
 -SerialCommand
+-Neopixel
 
+##Solder Feather
+-Diagram
+
+##Using Neopixel library
 
   
 
