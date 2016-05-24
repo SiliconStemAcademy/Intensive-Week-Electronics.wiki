@@ -183,63 +183,60 @@ Review: for() loop, user function (talk about void briefly), user function with 
 }
 
   
-#HSV to RGB
-     rgb hsv2rgb(hsv in)
+##HSV to RGB
+     volatile int rgb[3] = {0,0,0};
+void hsv2rgb(double h, double s, double v)
     {
         double      hh, p, q, t, ff;
         long        i;
-        rgb         out;
+        double		r, g, b;
 
-        if(in.s <= 0.0) {       // < is bogus, just shuts up warnings
-            out.r = in.v;
-            out.g = in.v;
-            out.b = in.v;
-            return out;
-        }
-        hh = in.h;
+        hh = h;
         if(hh >= 360.0) hh = 0.0;
         hh /= 60.0;
         i = (long)hh;
         ff = hh - i;
-        p = in.v * (1.0 - in.s);
-        q = in.v * (1.0 - (in.s * ff));
-        t = in.v * (1.0 - (in.s * (1.0 - ff)));
+        p = v * (1.0 - s);
+        q = v * (1.0 - (s * ff));
+        t = v * (1.0 - (s * (1.0 - ff)));
 
         switch(i) {
         case 0:
-            out.r = in.v;
-            out.g = t;
-            out.b = p;
+            r = v;
+            g = t;
+            b = p;
             break;
         case 1:
-            out.r = q;
-            out.g = in.v;
-            out.b = p;
+            r = q;
+            g = v;
+            b = p;
             break;
         case 2:
-            out.r = p;
-            out.g = in.v;
-            out.b = t;
+            r = p;
+            g = v;
+            b = t;
             break;
 
         case 3:
-            out.r = p;
-            out.g = q;
-            out.b = in.v;
+            r = p;
+            g = q;
+            b = v;
             break;
         case 4:
-            out.r = t;
-            out.g = p;
-            out.b = in.v;
+            r = t;
+            g = p;
+            b = v;
             break;
         case 5:
         default:
-            out.r = in.v;
-            out.g = p;
-            out.b = q;
+            r = v;
+            g = p;
+            b = q;
             break;
         }
-        return out;     
+        rgb[0] = r;
+        rgb[1] = g;
+        rgb[2] = b;
     }
   
 ##Libraries
