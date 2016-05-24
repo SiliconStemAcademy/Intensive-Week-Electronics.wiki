@@ -25,24 +25,24 @@ Review: for() loop, user function (talk about void briefly), user function with 
             
 ##How to random
 -Use random
-    long randNumber;
-    void randomPin() 
-    {
-       // if analog input pin 0 is unconnected, random analog
-       // noise will cause the call to randomSeed() to generate
-       // different seed numbers each time the sketch runs.
-       // randomSeed() will then shuffle the random function.
-       randomSeed(analogRead(0));
+     long randNumber;
+     void randomPin() 
+     {
+        // if analog input pin 0 is unconnected, random analog
+        // noise will cause the call to randomSeed() to generate
+        // different seed numbers each time the sketch runs.
+        // randomSeed() will then shuffle the random function.
+        randomSeed(analogRead(0));
 
-      // print a random number from 0 to 299
-      randNumber = random(300);
-      blinkPin(randNumber);
+        // print a random number from 0 to 299
+        randNumber = random(300);
+        blinkPin(randNumber);
 
-      // print a random number from 10 to 19
-      randNumber = random(10, 20);
-      blinkPin(randNumber);
-      delay(50);
-    }
+        // print a random number from 10 to 19
+        randNumber = random(10, 20);
+        blinkPin(randNumber);
+        delay(50);
+     }
   
 ##Add a button (digitalRead, INPUT vs INPUT_PULLUP)
 -add a software on/off button to the circuit. digitalRead(), two ways to setup pinMode INPUT vs INPUT_PULLUP
